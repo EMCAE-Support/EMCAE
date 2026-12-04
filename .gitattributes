@@ -1,0 +1,4 @@
+* text=auto
+.gitattributes text eol=lf
+.gitmodules text eol=lf
+*.md text eol=lf
